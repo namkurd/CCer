@@ -1,19 +1,25 @@
 import Link from "next/link";
-import { SAMPLE_PREDICTIONS, SAMPLE_SPEAKERS } from "@/lib/ledger/sample";
+import { getDataset } from "@/lib/ledger/data";
 import { statsFor } from "@/lib/ledger/scoring";
 import { GradeBadge, Gravity, Strip, pct } from "@/components/ledger";
 
 export default function Home() {
-  const rows = SAMPLE_SPEAKERS.map((s) => {
-    const preds = SAMPLE_PREDICTIONS.filter((p) => p.speaker === s.handle);
+  const { speakers, predictions, isSample } = getDataset();
+  const rows = speakers.map((s) => {
+    const preds = predictions.filter((p) => p.speaker === s.handle);
     return { s, preds, st: statsFor(preds) };
   }).sort((a, b) => b.st.gravity - a.st.gravity);
 
   return (
     <div className="space-y-6">
-      <div className="rounded-xl bg-contested/20 px-4 py-2 text-sm font-semibold">
-        SAMPLE DATA: fictional people and made-up claims, to show how scoring looks. Real sourced predictions come next.
-      </div>
+      {isSample ? (
+        <div className="rounded-xl bg-contested/20 px-4 py-2 text-sm font-semibold">SAMPLE DATA: fictional people and made-up claims.</div>
+      ) : (
+        <div className="rounded-xl bg-white px-4 py-2 text-sm ring-1 ring-ink/10">
+          <b>Early proof of concept.</b> {predictions.length} sourced predictions from {speakers.length} people. A small, uneven sample
+          (heavy on AI, markets and Musk), not a ranking of who is best. Every quote was re-checked against its source page. Open a profile to see the evidence and caveats.
+        </div>
+      )}
       <section>
         <h1 className="font-heading text-4xl font-extrabold text-purple">Who&apos;s full of it?</h1>
         <p className="mt-2 max-w-2xl text-ink/75">

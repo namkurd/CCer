@@ -1,0 +1,361 @@
+[
+  {
+    "speaker": "Elon Musk",
+    "speaker_role": "CEO of Tesla, SpaceX and xAI",
+    "claim": "AI will be smarter than any single human around the end of 2025",
+    "quote": "My guess is that we’ll have AI that is smarter than any one human probably around the end of next year",
+    "source_url": "https://fortune.com/2024/04/09/elon-musk-ai-smarter-than-humans-by-next-year/",
+    "source_title": "Elon Musk says he expects AI will be smarter than some humans by next year (Fortune; interview with Nicolai Tangen livestreamed on X)",
+    "made_at": "2024-04-09",
+    "deadline": "2025-12-31",
+    "topic": "ai",
+    "confidence": 70,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 5,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026",
+        "quote": "AGI didn’t materialize (contra predictions from Elon Musk and others)",
+        "published": "2025-12-20"
+      },
+      {
+        "url": "https://decrypt.co/355532/elon-musk-predicts-ai-outpace-human-intelligence-this-year",
+        "quote": "I think we might have AI that is smarter than any human by the end of this year",
+        "published": "2026-01-22"
+      },
+      {
+        "url": "https://www.lesswrong.com/posts/69qnNx8S7wkSKXJFY/2025-in-ai-predictions",
+        "quote": "Mostly false, though jagged capabilities make evaluation difficult.",
+        "published": "2026-01-02"
+      }
+    ],
+    "notes": "Phrased as 'my guess ... probably'. 'Smarter than any one human' is loosely defined; the grading sources are a critic (Marcus), a prediction-review post, and Musk's own January 2026 restatement with a later deadline. Marcus is an interested party."
+  },
+  {
+    "speaker": "Gary Marcus",
+    "speaker_role": "AI researcher and author of the Marcus on AI newsletter",
+    "claim": "No artificial general intelligence will arrive in 2025",
+    "quote": "We will not see artificial general intelligence this year, despite claims by Elon Musk to the contrary.",
+    "source_url": "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus",
+    "source_title": "25 AI Predictions for 2025, from Marcus on AI (newsletter)",
+    "made_at": "2025-01-01",
+    "deadline": "2025-12-31",
+    "topic": "ai",
+    "confidence": 85,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "hit",
+    "outcome_evidence": [
+      {
+        "url": "https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026",
+        "quote": "AGI didn’t materialize (contra predictions from Elon Musk and others)",
+        "published": "2025-12-20"
+      }
+    ],
+    "notes": "Listed by Marcus under 'High confidence'. Newsletter rather than podcast. Most observers also expected no AGI in 2025, so the call carried little information. Resolution evidence is Marcus's own review; no independent AGI declaration occurred, per the other sources in this file."
+  },
+  {
+    "speaker": "Gary Marcus",
+    "speaker_role": "AI researcher and author of the Marcus on AI newsletter",
+    "claim": "By end of 2025 no single AI system will solve more than 4 of the Marcus-Brundage tasks",
+    "quote": "No single system will solve more than 4 of the AI 2027 Marcus-Brundage tasks by the end of 2025.",
+    "source_url": "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus",
+    "source_title": "25 AI Predictions for 2025, from Marcus on AI (newsletter)",
+    "made_at": "2025-01-01",
+    "deadline": "2025-12-31",
+    "topic": "ai",
+    "confidence": 85,
+    "confidence_basis": "inferred",
+    "conviction": 3,
+    "importance": 3,
+    "baseline": null,
+    "outcome": "hit",
+    "outcome_evidence": [
+      {
+        "url": "https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026",
+        "quote": "No system solved more than 4 (or maybe any) of the Marcus-Brundage tasks.",
+        "published": "2025-12-20"
+      },
+      {
+        "url": "https://www.lesswrong.com/posts/69qnNx8S7wkSKXJFY/2025-in-ai-predictions",
+        "quote": "Evaluation: Correct. AI can perhaps pass the reading comprehension task. But not any 4 of the tasks.",
+        "published": "2026-01-02"
+      }
+    ],
+    "notes": "Tied to a bet with Miles Brundage announced a day earlier (per the same post). Newsletter rather than podcast. Resolution rests on Marcus's own review and a third-party review post (jessicata, LessWrong)."
+  },
+  {
+    "speaker": "Dario Amodei",
+    "speaker_role": "CEO of Anthropic",
+    "claim": "Within three to six months AI will be writing 90% of software code",
+    "quote": "I think we will be there in three to six months, where AI is writing 90% of the code.",
+    "source_url": "https://www.aol.com/anthropics-ceo-says-3-6-062716453.html",
+    "source_title": "Anthropic's CEO says that in 3 to 6 months, AI will be writing 90% of the code software developers were in charge of (Business Insider via AOL; remarks at a Council on Foreign Relations event, 2025-03-10)",
+    "made_at": "2025-03-14",
+    "deadline": "2025-09-14",
+    "topic": "ai",
+    "confidence": 85,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "void",
+    "outcome_evidence": [
+      {
+        "url": "https://www.lesswrong.com/posts/69qnNx8S7wkSKXJFY/2025-in-ai-predictions",
+        "quote": "Evaluation (6 months being Sep 2025): False in the relevant sense.",
+        "published": "2026-01-02"
+      }
+    ],
+    "notes": "Marked void because the metric is undefined (share of lines, merged code, or economically useful code) and reviewers disagree: the one cited review calls it false 'in the relevant sense', while Amodei has since said it holds inside Anthropic (reported in secondary coverage, not fetched here). The article date is 4 days after the 2025-03-10 event; the deadline is six months after the article date."
+  },
+  {
+    "speaker": "Chamath Palihapitiya",
+    "speaker_role": "Venture investor, All-In co-host",
+    "claim": "OpenAI's enterprise value will fall during 2024",
+    "quote": "I think the enterprise value of OpenAI goes down.",
+    "source_url": "https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/e160-2024-predictions-markets-tech-politics-and-more",
+    "source_title": "E160: 2024 Predictions! Markets, tech, politics, and more (All-In)",
+    "made_at": "2024-01-06",
+    "deadline": "2024-12-31",
+    "topic": "ai",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 3,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/2025-predictions-with-bestie-gavin-baker",
+        "quote": "Last year, enterprise value of OpenAI goes down from Chamal. It roughly doubled.",
+        "published": "2025-01-04"
+      },
+      {
+        "url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/2025-predictions-with-bestie-gavin-baker",
+        "quote": "Obviously, the one valuation we can track is OpenAI, and it doubled.",
+        "published": "2025-01-04"
+      }
+    ],
+    "notes": "Offered as his 'most contrarian belief of 2024'. Transcript has no speaker labels; attribution follows the host's prompt to Chamath and the 2025 recap. Resolution is the hosts' own statement in the next year's predictions episode (a later OpenAI funding round was the valuation marker)."
+  },
+  {
+    "speaker": "Chamath Palihapitiya",
+    "speaker_role": "Venture investor, All-In co-host",
+    "claim": "2025 will see the collapse of traditional auto OEMs, producing a wave of auto mega-mergers",
+    "quote": "I think the result of that will be a wave of auto mega mergers.",
+    "source_url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/2025-predictions-with-bestie-gavin-baker",
+    "source_title": "2025 Predictions with bestie Gavin Baker (All-In)",
+    "made_at": "2025-01-04",
+    "deadline": "2025-12-31",
+    "topic": "markets",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 3,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/all-in-s-2026-predictions",
+        "quote": "I think that we haven't seen exactly the consolidation, but we have seen those businesses come apart.",
+        "published": "2026-01-10"
+      }
+    ],
+    "notes": "Offered as his 'biggest business deal' pick; attribution follows the host's recap in the 2026 episode. The host who graded it gave partial credit (about two-thirds) because the businesses weakened without mergers. Graded a miss on the specific merger-wave claim. Not strictly AI/tech."
+  },
+  {
+    "speaker": "Gavin Baker",
+    "speaker_role": "Investor, Atreides Management; All-In guest",
+    "claim": "Enterprise application software stocks will underperform in 2025 as AI labs and clouds win agents",
+    "quote": "So I think enterprise application software will be in pain.",
+    "source_url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/2025-predictions-with-bestie-gavin-baker",
+    "source_title": "2025 Predictions with bestie Gavin Baker (All-In)",
+    "made_at": "2025-01-04",
+    "deadline": "2025-12-31",
+    "topic": "markets",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 3,
+    "baseline": null,
+    "outcome": "hit",
+    "outcome_evidence": [
+      {
+        "url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/all-in-s-2026-predictions",
+        "quote": "Let me give you, J. K. Out, let me just give you some numbers on that to show ServiceNow down 30%, Workday down 18%, DocuSign down 23%, Dropbox down 9%, and Box down 6% while the S&P was up 17%.",
+        "published": "2026-01-10"
+      }
+    ],
+    "notes": "Offered as 'worst performing asset'. Speaker attribution via the host's recap ('Gavin said enterprise SaaS'). Evidence is the hosts' own cited figures, not an independent index; the quoted figures are for five stocks only. Hedged in the same breath ('I could be wrong')."
+  },
+  {
+    "speaker": "Salim Ismail",
+    "speaker_role": "Founder, OpenExO; Moonshots co-host",
+    "claim": "Bitcoin will reach about $300,000 by the end of 2025",
+    "quote": "My guess is 300k by the end of the year.",
+    "source_url": "https://podscripts.co/podcasts/moonshots-with-peter-diamandis/whats-coming-in-2025-bitcoin-robots-space-exploration-the-ai-revolution-w-salim-ismail-ep-137",
+    "source_title": "What's Coming in 2025? Bitcoin, Robots, Space Exploration & the AI Revolution w/ Salim Ismail | EP #137 (Moonshots)",
+    "made_at": "2024-12-19",
+    "deadline": "2025-12-31",
+    "topic": "markets",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 3,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://finance.yahoo.com/news/bitcoin-set-first-yearly-loss-200008007.html",
+        "quote": "Now, it is on track to end the year more than 6% lower, after posting yearly gains the previous two years. It was last trading at $87,474.2.",
+        "published": "2025-12-31"
+      }
+    ],
+    "notes": "Transcript has no speaker labels; attribution to Ismail is inferred because Diamandis asks 'what are your predictions?' and the answer follows. Evidence is Reuters' 2025-12-31 report of Bitcoin near $87.5k and down for the year."
+  },
+  {
+    "speaker": "Peter Diamandis",
+    "speaker_role": "Founder, XPRIZE; Moonshots host",
+    "claim": "GPT-5 will be released by the end of 2025",
+    "quote": "I think we're going to see GPT 5 coming live by the end of 2025.",
+    "source_url": "https://podscripts.co/podcasts/moonshots-with-peter-diamandis/whats-coming-in-2025-bitcoin-robots-space-exploration-the-ai-revolution-w-salim-ismail-ep-137",
+    "source_title": "What's Coming in 2025? Bitcoin, Robots, Space Exploration & the AI Revolution w/ Salim Ismail | EP #137 (Moonshots)",
+    "made_at": "2024-12-19",
+    "deadline": "2025-12-31",
+    "topic": "ai",
+    "confidence": 70,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 2,
+    "baseline": null,
+    "outcome": "hit",
+    "outcome_evidence": [
+      {
+        "url": "https://techcrunch.com/2025/08/07/openais-gpt-5-is-here/",
+        "quote": "OpenAI has launched GPT-5, a new flagship AI model that will power the company’s next generation of ChatGPT.",
+        "published": "2025-08-07"
+      }
+    ],
+    "notes": "Transcript has no speaker labels; attribution to Diamandis is inferred from him summarizing 'what's your predictions for 2025' for the AI segment. Low-difficulty call, widely expected at the time."
+  },
+  {
+    "speaker": "Leopold Aschenbrenner",
+    "speaker_role": "Former OpenAI researcher; founder of an AGI-focused investment firm",
+    "claim": "Cumulative AI investment will reach about $1 trillion by 2027",
+    "quote": "We’re very much on track for a $1 trillion of total AI investment by 2027.",
+    "source_url": "https://www.dwarkesh.com/p/leopold-aschenbrenner",
+    "source_title": "Leopold Aschenbrenner — 2027 AGI, China/US super-intelligence race, & the return of history (Dwarkesh Podcast)",
+    "made_at": "2024-06-04",
+    "deadline": "2027-12-31",
+    "topic": "ai",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "Ambiguous whether 'total AI investment' means annual or cumulative spend; grader should pin the definition before scoring."
+  },
+  {
+    "speaker": "Leopold Aschenbrenner",
+    "speaker_role": "Former OpenAI researcher; founder of an AGI-focused investment firm",
+    "claim": "By 2027-2028 AI models will be as smart as the smartest experts and function like drop-in remote workers",
+    "quote": "By 2027-2028, it’ll get as smart as the smartest experts.",
+    "source_url": "https://www.dwarkesh.com/p/leopold-aschenbrenner",
+    "source_title": "Leopold Aschenbrenner — 2027 AGI, China/US super-intelligence race, & the return of history (Dwarkesh Podcast)",
+    "made_at": "2024-06-04",
+    "deadline": "2028-12-31",
+    "topic": "ai",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 3,
+    "importance": 5,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "Episode title and essay series frame this as 'AGI by 2027'. 'Smartest experts' needs an operational definition before grading."
+  },
+  {
+    "speaker": "Gary Marcus",
+    "speaker_role": "AI researcher and author of the Marcus on AI newsletter",
+    "claim": "No AGI will arrive in 2026 or 2027",
+    "quote": "We won’t get to AGI in 2026 (or 7).",
+    "source_url": "https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026",
+    "source_title": "Six (or seven) predictions for AI 2026 from a Generative AI realist (newsletter)",
+    "made_at": "2025-12-20",
+    "deadline": "2026-12-31",
+    "topic": "ai",
+    "confidence": 85,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "Deadline set to the 2026 year-end; the '(or 7)' extension runs to 2027-12-31. Marcus notes few would publicly disagree now. Newsletter rather than podcast."
+  },
+  {
+    "speaker": "Gary Marcus",
+    "speaker_role": "AI researcher and author of the Marcus on AI newsletter",
+    "claim": "Home humanoid robots (Optimus, Figure) will remain demos with little real product in 2026",
+    "quote": "Human domestic robots like Optimus and Figure will be all demo and very little product.",
+    "source_url": "https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026",
+    "source_title": "Six (or seven) predictions for AI 2026 from a Generative AI realist (newsletter)",
+    "made_at": "2025-12-20",
+    "deadline": "2026-12-31",
+    "topic": "ai",
+    "confidence": 85,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 3,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "'Very little product' is subjective; grader needs a threshold such as units shipped to homes."
+  },
+  {
+    "speaker": "Elon Musk",
+    "speaker_role": "CEO of Tesla, SpaceX and xAI",
+    "claim": "By 2030 AI will exceed the intelligence of all humans combined",
+    "quote": "I’m confident that by 2030 AI will exceed the intelligence of all humans combined",
+    "source_url": "https://www.fortune.com/2026/01/13/elon-musk-future-of-work-predictions-retirement-lifespan-robot-surgeons",
+    "source_title": "Elon Musk shares 4 bold predictions for the future of work (Fortune)",
+    "made_at": "2026-01-13",
+    "deadline": "2030-12-31",
+    "topic": "ai",
+    "confidence": 85,
+    "confidence_basis": "inferred",
+    "conviction": 3,
+    "importance": 5,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "Venue of the original remarks not stated in the Fortune excerpt read. Musk gave a related Davos remark on 2026-01-22 ('smarter than all of humanity collectively' around 2030 or 2031). 'Intelligence' is not operationally defined."
+  },
+  {
+    "speaker": "Ray Kurzweil",
+    "speaker_role": "Futurist, author and Google engineer",
+    "claim": "Human-level AI (AGI) arrives by 2029 or sooner",
+    "quote": "I think saying by the end of this decade is conservative.",
+    "source_url": "https://podscripts.co/podcasts/moonshots-with-peter-diamandis/the-man-who-predicted-agi-decades-ago-w-ray-kurzweil-ep-125",
+    "source_title": "The Man Who Predicted AGI Decades Ago w/ Ray Kurzweil | EP #125 (Moonshots)",
+    "made_at": "2024-10-24",
+    "deadline": "2029-12-31",
+    "topic": "ai",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 3,
+    "importance": 5,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "Asked 'do you still believe it's 2029?' he answered 'Yes'; he first gave 2029 in 1999 ('I said 2029 in 1999'). Transcript lacks speaker labels; attribution to Kurzweil is from the episode context. AGI definition unspecified."
+  }
+]

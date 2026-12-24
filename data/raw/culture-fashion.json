@@ -1,0 +1,252 @@
+[
+ {
+  "speaker": "Scott Galloway",
+  "speaker_role": "NYU Stern marketing professor, Prof G Media podcaster",
+  "claim": "Podcast advertising revenue will grow by 20% or more in 2025",
+  "quote": "My prediction is that pods ad revenue will grow by 20 plus percent in 2025.",
+  "source_url": "https://podscripts.co/podcasts/the-prof-g-pod-with-scott-galloway/no-mercy-no-malice-2025-predictions",
+  "source_title": "No Mercy / No Malice: 2025 Predictions (Prof G Pod transcript)",
+  "made_at": "2025-01-04",
+  "deadline": "2025-12-31",
+  "topic": "culture",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 2,
+  "baseline": null,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://radioink.com/?p=102310",
+    "quote": "Podcast advertising grew 17.6% year over year in 2025, reaching $2.862 billion",
+    "published": "2026-04-16"
+   }
+  ],
+  "notes": "IAB/PwC measure of US podcast ad revenue; Galloway also cited his own network's +30% since the election as context. Measurement definition differs from whatever he may have intended."
+ },
+ {
+  "speaker": "Scott Galloway",
+  "speaker_role": "NYU Stern marketing professor, Prof G Media podcaster",
+  "claim": "Shein will hold one of the biggest IPOs of 2025",
+  "quote": "Prediction number 10, IPO, Shein.",
+  "source_url": "https://podscripts.co/podcasts/the-prof-g-pod-with-scott-galloway/no-mercy-no-malice-2025-predictions",
+  "source_title": "No Mercy / No Malice: 2025 Predictions (Prof G Pod transcript)",
+  "made_at": "2025-01-04",
+  "deadline": "2025-12-31",
+  "topic": "fashion",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "baseline": null,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://semafor.com/article/12/28/2025/what-media-leaders-got-wrong-in-2025",
+    "quote": "I predicted that Shein would be one of the biggest IPOs of 2025 (disclosure: I'm an investor), but it's faced regulatory and market delays and has yet to go public.",
+    "published": "2025-12-28"
+   }
+  ],
+  "notes": "Transcript heading only states the topic; the 'biggest IPO' framing is confirmed by his own year-end self-assessment on Semafor. He disclosed being an investor."
+ },
+ {
+  "speaker": "Scott Galloway",
+  "speaker_role": "NYU Stern marketing professor, Prof G Media podcaster",
+  "claim": "Elon Musk will bid for Warner Bros. Discovery, CNN or another iconic media company in 2025",
+  "quote": "Musk bids for Warner Brothers Discovery, CNN, or another iconic media firm.",
+  "source_url": "https://podscripts.co/podcasts/the-prof-g-pod-with-scott-galloway/no-mercy-no-malice-2025-predictions",
+  "source_title": "No Mercy / No Malice: 2025 Predictions (Prof G Pod transcript)",
+  "made_at": "2025-01-04",
+  "deadline": "2025-12-31",
+  "topic": "culture",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "baseline": null,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://www.npr.org/2026/02/26/nx-s1-5727894/warner-bros-discovery-paramount-netflix",
+    "quote": "Warner Bros. Discovery said Thursday that it prefers the latest offer from rival Hollywood studio Paramount over a bid it accepted from Netflix.",
+    "published": "2026-02-26"
+   }
+  ],
+  "notes": "Evidence is an absence-of-event: the WBD sale contest in late 2025 was between Netflix and Paramount, with no Musk bid reported in that coverage. No separate source confirming no Musk bid for CNN/MSNBC was read."
+ },
+ {
+  "speaker": "Scott Galloway",
+  "speaker_role": "NYU Stern marketing professor, Prof G Media podcaster",
+  "claim": "Musk will lose control of Twitter/X or sell it during 2024",
+  "quote": "Musk loses control of Twitter or sells it.",
+  "source_url": "https://podscripts.co/podcasts/the-prof-g-pod-with-scott-galloway/no-mercy-no-malice-2024-predictions",
+  "source_title": "No Mercy / No Malice: 2024 Predictions (Prof G Pod transcript)",
+  "made_at": "2024-01-06",
+  "deadline": "2024-12-31",
+  "topic": "culture",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "baseline": null,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://techcrunch.com/2025/03/28/elon-musk-says-xai-acquired-x",
+    "quote": "Elon Musk's AI startup, xAI, has acquired his social media platform X, formerly known as Twitter, in an all-stock deal, he announced in a post on X Friday.",
+    "published": "2025-03-29"
+   }
+  ],
+  "notes": "Musk still owned X through 2024. The March 2025 xAI-X combination was an internal all-stock merger of Musk-controlled companies, after the deadline, and is not treated as a sale."
+ },
+ {
+  "speaker": "Scott Galloway",
+  "speaker_role": "NYU Stern marketing professor, Prof G Media podcaster",
+  "claim": "ByteDance (TikTok's parent) will reach a $1 trillion valuation in 2023",
+  "quote": "Apple is already a multi-trillion-dollar firm, and TikTok will cut the ribbon on its four-comma valuation this year.",
+  "source_url": "https://www.goodreads.com/author_blog_posts/23259734-2023-predictions",
+  "source_title": "2023 Predictions (Scott Galloway's Blog, Goodreads mirror)",
+  "made_at": "2022-12-30",
+  "deadline": "2023-12-31",
+  "topic": "culture",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "baseline": null,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://www.nbcsandiego.com/news/business/money-report/tiktok-parent-bytedance-offers-share-buyback-valuing-the-chinese-giant-at-268-billion/3373401",
+    "quote": "ByteDance is offering shareholders $160 per share, which values the firm at around $268 billion, the person said.",
+    "published": "2023-12-06"
+   }
+  ],
+  "notes": "The post's section heading is 'ByteDance Breaches $1 Trillion in Value'. ByteDance is private; the valuation reference is a December 2023 buyback, roughly a quarter of $1 trillion. Galloway's own later report card scored this item as a hit, which this record does not support."
+ },
+ {
+  "speaker": "Casey Newton",
+  "speaker_role": "Founder, Platformer; tech journalist and Hard Fork co-host",
+  "claim": "Threads will overtake X in daily users and become the leading text-based social network by end of 2024",
+  "quote": "Threads overtakes X in daily users and becomes the leading text-based social network.",
+  "source_url": "https://platformer.news/14-predictions-about-2024",
+  "source_title": "14 predictions about 2024 (Platformer)",
+  "made_at": "2023-12-15",
+  "deadline": "2024-12-31",
+  "topic": "culture",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "baseline": null,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://platformer.news/2025-tech-predictions-ai-google-threads-bluesky/",
+    "quote": "Wrong, I think. Threads hit an impressive 100 million daily active users, but in March X said it still had 250 million daily active users.",
+    "published": "2024-12-20"
+   }
+  ],
+  "notes": "Self-graded by Newton, who discounts X's own usage claims heavily. Third-party data later showed Threads passing X in daily mobile users in September 2025, after the deadline."
+ },
+ {
+  "speaker": "Casey Newton",
+  "speaker_role": "Founder, Platformer; tech journalist and Hard Fork co-host",
+  "claim": "Bluesky will wither in 2024 as Threads ascends",
+  "quote": "With Threads ascendant, Bluesky begins to wither as its development team prioritizes building its underlying protocol over growth, community management, and making improvements to the user experience.",
+  "source_url": "https://platformer.news/14-predictions-about-2024",
+  "source_title": "14 predictions about 2024 (Platformer)",
+  "made_at": "2023-12-15",
+  "deadline": "2024-12-31",
+  "topic": "culture",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 1,
+  "importance": 2,
+  "baseline": null,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://platformer.news/2025-tech-predictions-ai-google-threads-bluesky/",
+    "quote": "later watched in amazement as the app added millions of active users a day.",
+    "published": "2024-12-20"
+   }
+  ],
+  "notes": "Labelled a 'bonus prediction' by Newton. Evidence is his own year-end description of Bluesky's 2024 growth."
+ },
+ {
+  "speaker": "Casey Newton",
+  "speaker_role": "Founder, Platformer; tech journalist and Hard Fork co-host",
+  "claim": "Meta will shut down its celebrity-based AI chatbot characters during 2024",
+  "quote": "Meta kills off its incomprehensible celebrity-based AI characters.",
+  "source_url": "https://platformer.news/14-predictions-about-2024",
+  "source_title": "14 predictions about 2024 (Platformer)",
+  "made_at": "2023-12-15",
+  "deadline": "2024-12-31",
+  "topic": "culture",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 1,
+  "baseline": null,
+  "outcome": "hit",
+  "outcome_evidence": [
+   {
+    "url": "https://digitaltrends.com/computing/facebook-shelves-celebrity-ai-chatbot-program",
+    "quote": "Less than a year after its debut, Meta has quietly shuttered its celebrity chatbot program.",
+    "published": "2024-08-01"
+   }
+  ],
+  "notes": "Newton predicted it would 'die a quiet death over a holiday weekend'; it was reported in late July/August 2024."
+ },
+ {
+  "speaker": "Casey Newton",
+  "speaker_role": "Founder, Platformer; tech journalist and Hard Fork co-host",
+  "claim": "OpenAI will wind down its Sora video app by the end of 2026",
+  "quote": "OpenAI retires Sora.",
+  "source_url": "https://www.platformer.news/2026-tech-predictions-ai-bubble-openai-meta-google/",
+  "source_title": "11 predictions for 2026 (Platformer)",
+  "made_at": "2025-12-19",
+  "deadline": "2026-12-31",
+  "topic": "tech",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 2,
+  "baseline": null,
+  "outcome": "hit",
+  "outcome_evidence": [
+   {
+    "url": "https://www.cbsnews.com/news/sora-ai-openai-discontinues",
+    "quote": "\"We've decided to discontinue Sora in the consumer app and API.",
+    "published": "2026-03-24"
+   }
+  ],
+  "notes": "Resolved early: OpenAI announced discontinuation on 2026-03-24, before the 2026-12-31 deadline. Newton's text says 'A year from now' and 'early next year'. A final shutdown date was not confirmed in sources read."
+ },
+ {
+  "speaker": "Deborah Weinswig",
+  "speaker_role": "CEO and founder, Coresight Research (retail analyst)",
+  "claim": "About 15,000 US stores will close in 2025, well above 2024's 7,325",
+  "quote": "The group estimates that approximately 15,000 stores will close in the U.S. in 2025, while 5,800 stores will open, leaving a deficit of close to 10,000 stores.",
+  "source_url": "https://www.glossy.co/?p=183733",
+  "source_title": "The US could see 15,000 brick-and-mortar store closures in 2025 (Glossy)",
+  "made_at": "2025-01-23",
+  "deadline": "2025-12-31",
+  "topic": "fashion",
+  "confidence": null,
+  "confidence_basis": "none",
+  "conviction": 2,
+  "importance": 3,
+  "baseline": null,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://komonews.com/news/nation-world/this-year-saw-12-more-store-closures-but-2026-looking-better-for-retail-coresight-research-consumers",
+    "quote": "Retail expert Deborah Weinswig is bullish on the sector heading into 2026, even though 2025 saw 12% more store closures than last year.",
+    "published": "2025-12-30"
+   }
+  ],
+  "notes": "The forecast is the firm's (Coresight), reported by Glossy in a sentence attributed to 'the group'; Weinswig is quoted in the same article as CEO commenting on the 2024 data, not on the 15,000 figure itself. 12% above 2024's 7,325 is roughly 8,200, about 55% of the forecast. Retail category is general (apparel, drug, discount), not fashion-only."
+ }
+]

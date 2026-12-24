@@ -1,0 +1,352 @@
+[
+  {
+    "speaker": "Elon Musk",
+    "speaker_role": "CEO of Tesla and SpaceX; owner of xAI",
+    "claim": "AI smarter than any single human will exist around the end of 2025.",
+    "quote": "My guess is that we’ll have AI that is smarter than any one human probably around the end of next year,",
+    "source_url": "https://fortune.com/2024/04/09/elon-musk-ai-smarter-than-humans-by-next-year/",
+    "source_title": "Elon Musk says he expects AI will be smarter than some humans by next year | Fortune",
+    "made_at": "2024-04-09",
+    "deadline": "2025-12-31",
+    "topic": "ai",
+    "confidence": 70,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 5,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://www.businesstoday.in/amp/wef-2026/story/wef-summit-davos-2026-elon-musk-ai-software-technology-computing-power-512501-2026-01-22",
+        "quote": "“We may have AI smarter than any human by the end of this year. Definitely by next year,” Musk said.",
+        "published": "2026-01-22"
+      }
+    ],
+    "notes": "Said to Nicolai Tangen on X. Graded a miss because Musk himself restated the target as 'end of this year' (2026) in Jan 2026, implying it had not been reached by end-2025. 'Smarter than any one human' has no formal test, so the grade is a judgment call."
+  },
+  {
+    "speaker": "Dario Amodei",
+    "speaker_role": "CEO of Anthropic",
+    "claim": "AI will be writing 90% of code within three to six months.",
+    "quote": "I think we will be there in three to six months, where AI is writing 90% of the code.",
+    "source_url": "https://www.businessinsider.com/anthropic-ceo-ai-90-percent-code-3-to-6-months-2025-3",
+    "source_title": "Anthropic CEO: AI Will Be Writing 90% of Code in 3 to 6 Months - Business Insider",
+    "made_at": "2025-03-14",
+    "deadline": "2025-09-14",
+    "topic": "ai",
+    "confidence": 70,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://futurism.com/six-months-anthropic-coding",
+        "quote": "the consensus is that there’s essentially zero chance that 90 percent of it is being written by AI.",
+        "published": "2025-09-10"
+      }
+    ],
+    "notes": "Said at a Council on Foreign Relations event on 2025-03-10 (the CFR transcript confirms the wording); the source page was published 2025-03-14. The deadline is the outer end of his window. The grade rests on secondary commentary because there is no agreed measurement of how much code AI writes. A hit is conceivable for Anthropic's internal code but not for software overall."
+  },
+  {
+    "speaker": "Elon Musk",
+    "speaker_role": "CEO of Tesla and SpaceX; owner of xAI",
+    "claim": "Tesla will build several thousand Optimus humanoid robots in 2025 and they will be doing useful work by year end.",
+    "quote": "But will we succeed in making several thousand? Yes, I think we will.",
+    "source_url": "https://fortune.com/2025/01/30/elon-musk-reveals-massive-plans-tesla-optimus-self-driving-cars-humanoid-robots",
+    "source_title": "Elon Musk reveals massive plans for Tesla and Optimus—‘Things are really going to go ballistic next year’ | Fortune",
+    "made_at": "2025-01-30",
+    "deadline": "2025-12-31",
+    "topic": "tech",
+    "confidence": 80,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://electrek.co/2026/01/28/musk-admits-no-optimus-robots-are-doing-useful-work-at-tesla-after-claiming-otherwise/",
+        "quote": "Elon Musk admitted on Tesla’s Q4 2025 earnings call today that the company doesn’t have any Optimus robots doing useful work in its factories right now.",
+        "published": "2026-01-29"
+      },
+      {
+        "url": "https://electrek.co/2026/01/28/musk-admits-no-optimus-robots-are-doing-useful-work-at-tesla-after-claiming-otherwise/",
+        "quote": "Tesla never came close to producing thousands of Optimus robots in 2025.",
+        "published": "2026-01-29"
+      }
+    ],
+    "notes": "Earnings call of 2025-01-29, from the Fortune transcript. The same answer said roughly 10,000 were the internal plan and 'Probably not' for exactly 10,000 by December. Evidence source (Electrek) is a Tesla-critical outlet, but the Jan 2026 admission is Musk's own on the call."
+  },
+  {
+    "speaker": "Elon Musk",
+    "speaker_role": "CEO of Tesla and SpaceX; owner of xAI",
+    "claim": "Tesla will achieve Full Self-Driving that is safer than a human in 2022.",
+    "quote": "I would be shocked if we do not achieve Full Self-Driving safer than human this year. I would be shocked.",
+    "source_url": "https://electrek.co/2022/01/31/elon-musk-tesla-full-self-driving-safer-than-human-this-year-5-years-ahead-of-everyone/",
+    "source_title": "Elon Musk: I would be shocked if Tesla does not achieve Full Self-Driving that is safer than human drivers this year | Electrek",
+    "made_at": "2022-01-31",
+    "deadline": "2022-12-31",
+    "topic": "tech",
+    "confidence": 95,
+    "confidence_basis": "inferred",
+    "conviction": 3,
+    "importance": 5,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://electrek.co/2026/04/22/tesla-elon-musk-unsupervised-fsd-consumer-cars-q4-delay-again/",
+        "quote": "unsupervised Full Self-Driving for consumer vehicles won’t arrive until Q4 2026 at the earliest",
+        "published": "2026-04-22"
+      }
+    ],
+    "notes": "Said on the Q4 2021 earnings call (late Jan 2022). The article notes he did not say which metric would count as 'safer than human', so grading is a judgment: as of Apr 2026 unsupervised FSD for consumer cars still had not shipped. The evidence is a later Electrek article, not a 2022 end-of-year review."
+  },
+  {
+    "speaker": "Elon Musk",
+    "speaker_role": "CEO of Tesla and SpaceX; owner of xAI",
+    "claim": "Tesla is tentatively aiming to build 50,000 Semi trucks in 2024.",
+    "quote": "It takes about a year to ramp up production. So, we’re tentatively aiming for 50,000 units in 2024 for Tesla Semi in North America.",
+    "source_url": "https://electrek.co/2022/10/20/tesla-semi-ramp-50000-electric-trucks-per-year/",
+    "source_title": "Tesla is aiming to ramp up to 50,000 Tesla Semi electric trucks per year | Electrek",
+    "made_at": "2022-10-20",
+    "deadline": "2024-12-31",
+    "topic": "tech",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 3,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://electrek.co/2024/04/24/tesla-plans-electric-semi-truck-volume-production-late-2025/",
+        "quote": "Tesla has updated its timeline for Tesla Semi, its all-electric semi truck, with now a plan to reach volume production in “late 2025.”",
+        "published": "2024-04-24"
+      }
+    ],
+    "notes": "Said on the Q3 2022 earnings call. The word 'tentatively' makes it a target rather than a flat prediction, hence no confidence value. Tesla itself moved volume production to late 2025 in April 2024, before the deadline."
+  },
+  {
+    "speaker": "Elon Musk",
+    "speaker_role": "CEO of Tesla, SpaceX and Neuralink",
+    "claim": "Neuralink will have a device installed in a human within about six months.",
+    "quote": "we think probably in about six months, we should be able to have a Neuralink installed in a human.",
+    "source_url": "https://www.engadget.com/neuralink-ceo-elon-musk-expects-human-trials-within-six-months-025416421.html",
+    "source_title": "Neuralink CEO Elon Musk expects human trials within six months | Engadget",
+    "made_at": "2022-12-01",
+    "deadline": "2023-06-01",
+    "topic": "science",
+    "confidence": 70,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 3,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://fortune.com/2024/01/30/elon-musk-neuralink-implant-first-human-patient/",
+        "quote": "Billionaire businessman Elon Musk has announced his brain chip company, Neuralink, has completed its first implant on a human patient.",
+        "published": "2024-01-30"
+      }
+    ],
+    "notes": "Neuralink 'show and tell' event, 2022-11-30 local time. The first human implant was announced about 14 months after the claim. The deadline is exactly six months from the source date."
+  },
+  {
+    "speaker": "Elon Musk",
+    "speaker_role": "CEO of SpaceX and Tesla",
+    "claim": "SpaceX will launch about five uncrewed Starships to Mars in the late-2026 transfer window.",
+    "quote": "SpaceX plans to launch about five uncrewed Starship missions to Mars in two years, CEO Elon Musk said on Sunday in a post on social media platform X.",
+    "source_url": "https://www.timeslive.co.za/news/sci-tech/2024-09-23-spacex-plans-to-send-five-uncrewed-starships-to-mars-in-two-years-musk/",
+    "source_title": "SpaceX plans to send five uncrewed Starships to Mars in two years: Musk | TimesLIVE (Reuters)",
+    "made_at": "2024-09-23",
+    "deadline": "2026-12-31",
+    "topic": "science",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 5,
+    "baseline": null,
+    "outcome": "miss",
+    "outcome_evidence": [
+      {
+        "url": "https://www.19fortyfive.com/2026/08/the-mars-launch-window-opens-in-november-2026-and-closes-about-a-month-later-the-next-one-is-in-2029/",
+        "quote": "For years, Elon Musk insisted that SpaceX would send its first uncrewed Starships to Mars by late 2026. But that timeline has since slipped",
+        "published": "2026-08-09"
+      }
+    ],
+    "notes": "The quote is Reuters' wording, not a direct Musk quote; the same article quotes him saying the first Starships would go 'when the next Earth-Mars transfer window opens'. The window runs about Nov-Dec 2026. In May 2025 he gave it 50-50 odds and in Aug 2025 'slight chance' (Wccftech), so he downgraded it himself. The grade rests on an Aug 2026 article saying the timeline slipped, and I found no report of a launch as of today."
+  },
+  {
+    "speaker": "Marc Benioff",
+    "speaker_role": "Chair and CEO of Salesforce",
+    "claim": "Salesforce will empower one billion agents with Agentforce by the end of 2025.",
+    "quote": "Our vision is bold: to empower one billion agents with Agentforce by the end of 2025.",
+    "source_url": "https://www.bandt.com.au/like-a-self-driving-car-salesforce-plans-to-empower-one-billion-autonomous-ai-agents-by-the-end-of-2025-ceo-marc-benioff/",
+    "source_title": "‘Like a Self Driving Car’: Salesforce Plans To ‘Empower One Billion Autonomous AI Agents’ By The End Of 2025 – CEO Marc Benioff | B&T",
+    "made_at": "2024-09-13",
+    "deadline": "2025-12-31",
+    "topic": "ai",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 3,
+    "baseline": null,
+    "outcome": "void",
+    "outcome_evidence": [
+      {
+        "url": "https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/",
+        "quote": "Salesforce has closed over 29,000 Agentforce deals since launch, up 50% Q/Q",
+        "published": "2026-02-25"
+      }
+    ],
+    "notes": "Voided as ungradable, not a hit. Salesforce did not publish a count of deployed agents; it reports deals, ARR ($800M) and 'agentic work units' (2.4B). The figures it did publish look far from a billion agents, but a count was never stated. A company goal rather than a forecast, and he repeated a 'billion agents within one year' goal to TechCrunch in Nov 2024."
+  },
+  {
+    "speaker": "Mark Zuckerberg",
+    "speaker_role": "Founder and CEO of Meta",
+    "claim": "In 2025 Meta and other AI companies will have an AI that can work as a mid-level software engineer.",
+    "quote": "Probably in 2025, we at Meta, as well as the other companies that are basically working on this, are going to have an AI that can effectively be a sort of mid-level engineer that you have at your company that can write code",
+    "source_url": "https://fortune.com/2025/01/24/mark-zuckerberg-ai-engineer-capex-spend",
+    "source_title": "Mark Zuckerberg says AI will do the work of mid-level engineers at Meta | Fortune",
+    "made_at": "2025-01-24",
+    "deadline": "2025-12-31",
+    "topic": "ai",
+    "confidence": 70,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "void",
+    "outcome_evidence": [
+      {
+        "url": "https://www.gadgetreview.com/zuckerberg-promised-ai-would-replace-engineers-his-own-town-hall-says-otherwise",
+        "quote": "Zuckerberg told staff that AI agent development had stalled over four months, per Reuters",
+        "published": "2026-07-07"
+      }
+    ],
+    "notes": "From the Joe Rogan Experience interview earlier in Jan 2025; the Fortune article carries the quote. Voided because 'effectively a mid-level engineer' has no objective test. The only resolution source found is secondary commentary suggesting it did not materialise as stated, and it concerns agent development stalling, not an end-2025 verdict."
+  },
+  {
+    "speaker": "Sam Altman",
+    "speaker_role": "CEO of OpenAI",
+    "claim": "OpenAI is tracking toward an intern-level AI research assistant by September 2026.",
+    "quote": "tracking toward achieving an intern-level research assistant by September 2026",
+    "source_url": "https://techcrunch.com/2025/10/28/sam-altman-says-openai-will-have-a-legitimate-ai-researcher-by-2028/",
+    "source_title": "Sam Altman says OpenAI will have a ‘legitimate AI researcher’ by 2028 | TechCrunch",
+    "made_at": "2025-10-28",
+    "deadline": "2026-09-30",
+    "topic": "ai",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "hit",
+    "outcome_evidence": [
+      {
+        "url": "https://www.engadget.com/2251859/openai-says-it-reached-its-goal-of-creating-an-automated-research-intern/",
+        "quote": "Beyond hitting its objective of creating an intern-level assistant powered by AI by September of this year, OpenAI added that it was \"making strong progress toward creating an automated AI researcher by March of 2028.\"",
+        "published": "2026-09-06"
+      }
+    ],
+    "notes": "The quote is TechCrunch's wording of Altman's 2025-10-28 livestream remarks, not a verbatim Altman quote. The hit is self-reported by OpenAI, with its own definition of 'intern'; I found no independent verification."
+  },
+  {
+    "speaker": "Sam Altman",
+    "speaker_role": "CEO of OpenAI",
+    "claim": "2026 will likely see AI systems that can figure out novel insights.",
+    "quote": "Altman claimed that next year, in 2026, the world will “likely see the arrival of [AI] systems that can figure out novel insights.”",
+    "source_url": "https://techcrunch.com/2025/06/11/sam-altman-thinks-ai-will-have-novel-insights-next-year",
+    "source_title": "Sam Altman thinks AI will have ‘novel insights’ next year | TechCrunch",
+    "made_at": "2025-06-11",
+    "deadline": "2026-12-31",
+    "topic": "ai",
+    "confidence": 70,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "From Altman's 'The Gentle Singularity' post (his blog reads: '2026 will likely see the arrival of systems that can figure out novel insights.'). TechCrunch itself calls the claim somewhat vague, so grading it will need a definition of 'novel insights'. The deadline is a week away at writing and the outcome is not yet graded."
+  },
+  {
+    "speaker": "Jensen Huang",
+    "speaker_role": "Founder and CEO of Nvidia",
+    "claim": "Within five years AI will do well on every test a human can be given.",
+    "quote": "I'm guessing in five years time, we'll do well on every single one",
+    "source_url": "https://www.foxbusiness.com/technology/nvidia-ceo-jensen-huang-says-ai-could-pass-most-human-tests-5-years",
+    "source_title": "Nvidia CEO Jensen Huang says AI could pass most human tests in 5 years | Fox Business",
+    "made_at": "2024-03-03",
+    "deadline": "2029-03-03",
+    "topic": "ai",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "Said at the SIEPR Economic Summit at Stanford on 2024-03-01; he made it conditional on how AGI is defined. The full quote begins 'If I gave an AI… every single test that you can possibly imagine…'. Fox's headline says 'most' tests while the quote says 'every single one'."
+  },
+  {
+    "speaker": "Cathie Wood",
+    "speaker_role": "CEO and CIO of ARK Invest",
+    "claim": "The global robotaxi opportunity will deliver $8 to $10 trillion in revenue by 2030.",
+    "quote": "We think that the robotaxi opportunity, globally, will deliver $8 to $10 trillion in revenue by 2030,",
+    "source_url": "https://fortune.com/2023/04/21/cathie-wood-tesla-stock-price-2000-robotaxi-boom/",
+    "source_title": "Cathie Wood thinks a robotaxi boom will boost Tesla stock to $2,000 within 5 years | Fortune",
+    "made_at": "2023-04-21",
+    "deadline": "2030-12-31",
+    "topic": "markets",
+    "confidence": 85,
+    "confidence_basis": "inferred",
+    "conviction": 2,
+    "importance": 4,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "Told CNBC on 2023-04-20. The same Fortune article says she argued Tesla stock would reach $2,000 by 2027 (Fortune's paraphrase, so not used as the quote); that one could be graded in 2027. ARK later set a $2,600 Tesla target for 2029-2030 per other coverage, not read here."
+  },
+  {
+    "speaker": "Demis Hassabis",
+    "speaker_role": "CEO of Google DeepMind",
+    "claim": "Over the next five to ten years AI capabilities will move toward artificial general intelligence.",
+    "quote": "I think over the next five to 10 years, a lot of those capabilities will start coming to the fore and we’ll start moving towards what we call artificial general intelligence,",
+    "source_url": "https://www.nbcnews.com/business/business-news/ai-can-match-humans-task-will-five-10-years-google-deepmind-ceo-says-rcna196771",
+    "source_title": "AI that can match humans at any task will be here in five to 10 years, Google DeepMind CEO says | NBC News",
+    "made_at": "2025-03-17",
+    "deadline": "2035-03-17",
+    "topic": "ai",
+    "confidence": null,
+    "confidence_basis": "none",
+    "conviction": 2,
+    "importance": 5,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "London briefing, 2025-03-17. The wording is 'start moving towards' AGI, which is soft, and the deadline is the outer edge of his window. Other outlets report him giving a roughly 50% chance of AGI by 2030 in other settings (Lex Fridman, Davos); I did not read those, so they are not used."
+  },
+  {
+    "speaker": "Ray Kurzweil",
+    "speaker_role": "Author, futurist and principal researcher at Google",
+    "claim": "AI will reach human-level intelligence and AGI by 2029.",
+    "quote": "I have stayed consistent. So 2029, both for human-level intelligence and for artificial general intelligence (AGI) – which is a little bit different.",
+    "source_url": "https://www.theguardian.com/technology/article/2024/jun/29/ray-kurzweil-google-ai-the-singularity-is-nearer",
+    "source_title": "AI scientist Ray Kurzweil: ‘We are going to expand intelligence a millionfold by 2045’ | The Guardian",
+    "made_at": "2024-06-29",
+    "deadline": "2029-12-31",
+    "topic": "ai",
+    "confidence": 85,
+    "confidence_basis": "inferred",
+    "conviction": 3,
+    "importance": 5,
+    "baseline": null,
+    "outcome": "open",
+    "outcome_evidence": [],
+    "notes": "He has held the 2029 date for about two decades, so this restatement is part of a long-running prediction. He distinguishes human-level intelligence (matching skilled humans in most respects) from AGI. The interview also repeats his 2045 Singularity date."
+  }
+]

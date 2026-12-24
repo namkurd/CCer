@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { SAMPLE_PREDICTIONS, SAMPLE_SPEAKERS } from "@/lib/ledger/sample";
+import { getDataset } from "@/lib/ledger/data";
 import { statsFor, weight, points } from "@/lib/ledger/scoring";
 import type { Prediction } from "@/lib/ledger/types";
 import { GradeBadge, Gravity, Strip, pct } from "@/components/ledger";
@@ -15,8 +15,11 @@ function Card({ p }: { p: Prediction }) {
         {p.outcome !== "open" && <Gravity value={points(p)} />}
       </div>
       <p className="mt-1 text-sm italic text-ink/65">“{p.source.quote}”</p>
+      <p className="mt-1 text-xs"><a href={p.source.url} target="_blank" rel="noreferrer" className="text-purple underline">Source</a> · said {p.madeAt}
+        {p.evidence?.map((e, i) => <span key={e.url}> · <a href={e.url} target="_blank" rel="noreferrer" className="text-purple underline">Outcome evidence{p.evidence!.length > 1 ? ` ${i + 1}` : ""}</a></span>)}</p>
+      {p.notes && <details className="mt-1 text-xs text-ink/65"><summary className="cursor-pointer font-semibold">Caveats</summary><p className="mt-1">{p.notes}</p></details>}
       <div className="mt-2 flex flex-wrap gap-2 text-xs">
-        <span className="rounded-md bg-white px-2 py-0.5 ring-1 ring-ink/10">{p.confidence ?? "?"}% sure</span>
+        <span className="rounded-md bg-white px-2 py-0.5 ring-1 ring-ink/10">{p.confidence === null ? "no % given" : `${p.confidence}% ${p.confidenceBasis === "inferred" ? "(inferred)" : "sure"}`}</span>
         <span className="rounded-md bg-purple-light/25 px-2 py-0.5 text-purple">{CONV[p.conviction]}</span>
         <span className="rounded-md bg-white px-2 py-0.5 ring-1 ring-ink/10">Stakes {p.importance}/5</span>
         <span className="rounded-md bg-white px-2 py-0.5 ring-1 ring-ink/10">{p.baseline === null ? "odds unknown" : `consensus ${Math.round(p.baseline * 100)}%`}</span>
@@ -29,9 +32,10 @@ function Card({ p }: { p: Prediction }) {
 
 export default async function Person({ params }: { params: Promise<{ handle: string }> }) {
   const { handle } = await params;
-  const s = SAMPLE_SPEAKERS.find((x) => x.handle === handle);
+  const { speakers, predictions, isSample } = getDataset();
+  const s = speakers.find((x) => x.handle === handle);
   if (!s) return notFound();
-  const preds = SAMPLE_PREDICTIONS.filter((p) => p.speaker === handle);
+  const preds = predictions.filter((p) => p.speaker === handle);
   const st = statsFor(preds);
   const open = preds.filter((p) => p.outcome === "open").sort((a, b) => weight(b) - weight(a));
   const done = preds.filter((p) => p.outcome === "hit" || p.outcome === "miss").sort((a, b) => Math.abs(points(b)) - Math.abs(points(a)));
@@ -42,7 +46,7 @@ export default async function Person({ params }: { params: Promise<{ handle: str
     <div className="space-y-6">
       <div className="flex items-center gap-4">
         <GradeBadge grade={st.grade} provisional={st.provisional} />
-        <div><h1 className="font-heading text-3xl font-extrabold text-purple">{s.name}</h1><p className="text-ink/60">{s.role} · sample data</p></div>
+        <div><h1 className="font-heading text-3xl font-extrabold text-purple">{s.name}</h1><p className="text-ink/60">{s.role}{isSample ? " · sample data" : ""}</p></div>
       </div>
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Stat k="Record" v={`${st.hits}–${st.misses}`} /><Stat k="Hit rate" v={pct(st.hitRate)} />

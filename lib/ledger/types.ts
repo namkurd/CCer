@@ -16,6 +16,10 @@ export type Prediction = {
   baseline: number | null;   // 0..1 consensus/base-rate probability at the time; null = unknown
   outcome: Outcome;
   source: { title: string; url: string; quote: string };
+  evidence?: { url: string; quote: string; published: string }[];
+  notes?: string;
+  confidenceBasis?: "stated" | "inferred" | "none";
 };
 
 export type Speaker = { handle: string; name: string; role: string };
+export type Dataset = { speakers: Speaker[]; predictions: Prediction[]; isSample: boolean };

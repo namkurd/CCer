@@ -1,0 +1,279 @@
+[
+  {
+    "file": "culture-fashion.json",
+    "reason": "quote not found verbatim on source page",
+    "r": {
+      "speaker": "Casey Newton",
+      "speaker_role": "Founder, Platformer; tech journalist and Hard Fork co-host",
+      "claim": "Threads will overtake X in daily users and become the leading text-based social network by end of 2024",
+      "quote": "Threads overtakes X in daily users and becomes the leading text-based social network.",
+      "source_url": "https://platformer.news/14-predictions-about-2024",
+      "source_title": "14 predictions about 2024 (Platformer)",
+      "made_at": "2023-12-15",
+      "deadline": "2024-12-31",
+      "topic": "culture",
+      "confidence": 85,
+      "confidence_basis": "inferred",
+      "conviction": 2,
+      "importance": 3,
+      "baseline": null,
+      "outcome": "miss",
+      "outcome_evidence": [
+        {
+          "url": "https://platformer.news/2025-tech-predictions-ai-google-threads-bluesky/",
+          "quote": "Wrong, I think. Threads hit an impressive 100 million daily active users, but in March X said it still had 250 million daily active users.",
+          "published": "2024-12-20"
+        }
+      ],
+      "notes": "Self-graded by Newton, who discounts X's own usage claims heavily. Third-party data later showed Threads passing X in daily mobile users in September 2025, after the deadline."
+    }
+  },
+  {
+    "file": "culture-fashion.json",
+    "reason": "quote not found verbatim on source page",
+    "r": {
+      "speaker": "Casey Newton",
+      "speaker_role": "Founder, Platformer; tech journalist and Hard Fork co-host",
+      "claim": "Meta will shut down its celebrity-based AI chatbot characters during 2024",
+      "quote": "Meta kills off its incomprehensible celebrity-based AI characters.",
+      "source_url": "https://platformer.news/14-predictions-about-2024",
+      "source_title": "14 predictions about 2024 (Platformer)",
+      "made_at": "2023-12-15",
+      "deadline": "2024-12-31",
+      "topic": "culture",
+      "confidence": 85,
+      "confidence_basis": "inferred",
+      "conviction": 2,
+      "importance": 1,
+      "baseline": null,
+      "outcome": "hit",
+      "outcome_evidence": [
+        {
+          "url": "https://digitaltrends.com/computing/facebook-shelves-celebrity-ai-chatbot-program",
+          "quote": "Less than a year after its debut, Meta has quietly shuttered its celebrity chatbot program.",
+          "published": "2024-08-01"
+        }
+      ],
+      "notes": "Newton predicted it would 'die a quiet death over a holiday weekend'; it was reported in late July/August 2024."
+    }
+  },
+  {
+    "file": "culture-fashion.json",
+    "reason": "quote not found verbatim on source page",
+    "r": {
+      "speaker": "Casey Newton",
+      "speaker_role": "Founder, Platformer; tech journalist and Hard Fork co-host",
+      "claim": "OpenAI will wind down its Sora video app by the end of 2026",
+      "quote": "OpenAI retires Sora.",
+      "source_url": "https://www.platformer.news/2026-tech-predictions-ai-bubble-openai-meta-google/",
+      "source_title": "11 predictions for 2026 (Platformer)",
+      "made_at": "2025-12-19",
+      "deadline": "2026-12-31",
+      "topic": "tech",
+      "confidence": 85,
+      "confidence_basis": "inferred",
+      "conviction": 2,
+      "importance": 2,
+      "baseline": null,
+      "outcome": "hit",
+      "outcome_evidence": [
+        {
+          "url": "https://www.cbsnews.com/news/sora-ai-openai-discontinues",
+          "quote": "\"We've decided to discontinue Sora in the consumer app and API.",
+          "published": "2026-03-24"
+        }
+      ],
+      "notes": "Resolved early: OpenAI announced discontinuation on 2026-03-24, before the 2026-12-31 deadline. Newton's text says 'A year from now' and 'early next year'. A final shutdown date was not confirmed in sources read."
+    }
+  },
+  {
+    "file": "markets.json",
+    "reason": "quote not found verbatim on source page",
+    "r": {
+      "speaker": "Mike Wilson",
+      "speaker_role": "Morgan Stanley strategist",
+      "claim": "S&P 500 will end 2023 near 3,900 (almost unchanged), after a Q1 trough of 3,000-3,300",
+      "quote": "The top-rated strategist sees a “volatile path” to get to his 2023 year-end S&P 500 base-case target of 3,900 index points, about 2% below where the gauge closed on Friday.",
+      "source_url": "https://fortune.com/2022/11/14/wall-street-top-strategist-morgan-stanley-michael-wilson-stocks-on-volatile-path-to-nowhere-in-2023/",
+      "source_title": "Fortune: Wall Street's top strategist sees volatile path to nowhere in 2023",
+      "made_at": "2022-11-14",
+      "deadline": "2023-12-31",
+      "topic": "markets",
+      "confidence": 70,
+      "confidence_basis": "inferred",
+      "conviction": 2,
+      "importance": 4,
+      "baseline": null,
+      "outcome": "miss",
+      "outcome_evidence": [
+        {
+          "url": "https://www.boston.com/news/business/2023/12/29/stocks-end-2023-up-20-for-the-year-as-resilient-economy-energizes-investors/",
+          "quote": "The S&P 500 slipped 13.52 points, or 0.3%, to 4,769.83.",
+          "published": "2023-12-29"
+        }
+      ],
+      "notes": "Quote is Fortune's description of Wilson's target, not a verbatim Wilson sentence. S&P 500 closed 2023 at 4,769.83, ~22% above target. Grading rule used: point targets count as hit only if the actual close landed within 5% of the target."
+    }
+  },
+  {
+    "file": "markets.json",
+    "reason": "quote not found verbatim on source page",
+    "r": {
+      "speaker": "Peter Schiff",
+      "speaker_role": "CEO, Euro Pacific Capital",
+      "claim": "US year-over-year inflation rises to retake its 2022 high by end of 2023, or else in 2024",
+      "quote": "I still think, by the end of the year, inflation will be headed higher again, with the year-over-year increase possibly taking out the high from 2022. If it doesn't take out the 2022 high in 2023, it will do so in 2024.",
+      "source_url": "https://foxbusiness.com/markets/peter-schiff-inflation-higher-year-end-us-debt-top-economic-hurdles",
+      "source_title": "Fox Business: Peter Schiff: Inflation will be higher by year's end",
+      "made_at": "2023-01-25",
+      "deadline": "2024-12-31",
+      "topic": "markets",
+      "confidence": 85,
+      "confidence_basis": "inferred",
+      "conviction": 2,
+      "importance": 4,
+      "baseline": null,
+      "outcome": "miss",
+      "outcome_evidence": [
+        {
+          "url": "https://www.cbsnews.com/news/cpi-report-today-inflation-december-2024-federal-reserve-interest-rates/",
+          "quote": "inflation after it hit a four-decade high of 9.1% in June 2022",
+          "published": "2025-01-15"
+        },
+        {
+          "url": "https://www.foxbusiness.com/economy/cpi-inflation-december-2024",
+          "quote": "ticking up to 2.9% on an annual basis. The 2.9% reading is the highest since July 2024.",
+          "published": "2025-01-15"
+        }
+      ],
+      "notes": "'Possibly' hedges the first half; the 2024 clause is stated flatly. CPI was 2.9% in Dec 2024 vs 9.1% peak in June 2022. CBS quote is a substring of the sentence on the page."
+    }
+  },
+  {
+    "file": "open-watchlist.json",
+    "reason": "quote not found verbatim on source page",
+    "r": {
+      "speaker": "Savita Subramanian",
+      "speaker_role": "Head of US equity & quant strategy, Bank of America",
+      "claim": "S&P 500 will finish 2027 at 7,800 (bull 8,500, bear 6,600).",
+      "quote": "Bank of America's Savita Subramanian expects the S&P 500 to finish 2027 at 7,800, roughly 8.3% above Tuesday's close of about 7,201.",
+      "source_url": "https://www.roic.ai/news/bofas-subramanian-sees-sp-500-at-7800-by-end-2027-warns-of-volatile-path-11-25-2026",
+      "source_title": "BofA's Subramanian Sees S&P 500 at 7,800 by End-2027 (Roic News)",
+      "made_at": "2026-11-25",
+      "deadline": "2027-12-31",
+      "topic": "markets",
+      "confidence": null,
+      "confidence_basis": "none",
+      "conviction": 2,
+      "importance": 3,
+      "baseline": null,
+      "outcome": "open",
+      "outcome_evidence": [],
+      "notes": "Page title dated 11-25-2026 in URL; scenarios are not assigned probabilities. Index had traded above 7,800 in Oct 2026. Role title not on page."
+    }
+  },
+  {
+    "file": "tech-ceos.json",
+    "reason": "quote not found verbatim on source page",
+    "r": {
+      "speaker": "Elon Musk",
+      "speaker_role": "CEO of Tesla and SpaceX; owner of xAI",
+      "claim": "Tesla is tentatively aiming to build 50,000 Semi trucks in 2024.",
+      "quote": "It takes about a year to ramp up production. So, we’re tentatively aiming for 50,000 units in 2024 for Tesla Semi in North America.",
+      "source_url": "https://electrek.co/2022/10/20/tesla-semi-ramp-50000-electric-trucks-per-year/",
+      "source_title": "Tesla is aiming to ramp up to 50,000 Tesla Semi electric trucks per year | Electrek",
+      "made_at": "2022-10-20",
+      "deadline": "2024-12-31",
+      "topic": "tech",
+      "confidence": null,
+      "confidence_basis": "none",
+      "conviction": 2,
+      "importance": 3,
+      "baseline": null,
+      "outcome": "miss",
+      "outcome_evidence": [
+        {
+          "url": "https://electrek.co/2024/04/24/tesla-plans-electric-semi-truck-volume-production-late-2025/",
+          "quote": "Tesla has updated its timeline for Tesla Semi, its all-electric semi truck, with now a plan to reach volume production in “late 2025.”",
+          "published": "2024-04-24"
+        }
+      ],
+      "notes": "Said on the Q3 2022 earnings call. The word 'tentatively' makes it a target rather than a flat prediction, hence no confidence value. Tesla itself moved volume production to late 2025 in April 2024, before the deadline."
+    }
+  },
+  {
+    "file": "tech-ceos.json",
+    "reason": "under 6 months out",
+    "r": {
+      "speaker": "Elon Musk",
+      "speaker_role": "CEO of Tesla, SpaceX and Neuralink",
+      "claim": "Neuralink will have a device installed in a human within about six months.",
+      "quote": "we think probably in about six months, we should be able to have a Neuralink installed in a human.",
+      "source_url": "https://www.engadget.com/neuralink-ceo-elon-musk-expects-human-trials-within-six-months-025416421.html",
+      "source_title": "Neuralink CEO Elon Musk expects human trials within six months | Engadget",
+      "made_at": "2022-12-01",
+      "deadline": "2023-06-01",
+      "topic": "science",
+      "confidence": 70,
+      "confidence_basis": "inferred",
+      "conviction": 2,
+      "importance": 3,
+      "baseline": null,
+      "outcome": "miss",
+      "outcome_evidence": [
+        {
+          "url": "https://fortune.com/2024/01/30/elon-musk-neuralink-implant-first-human-patient/",
+          "quote": "Billionaire businessman Elon Musk has announced his brain chip company, Neuralink, has completed its first implant on a human patient.",
+          "published": "2024-01-30"
+        }
+      ],
+      "notes": "Neuralink 'show and tell' event, 2022-11-30 local time. The first human implant was announced about 14 months after the claim. The deadline is exactly six months from the source date."
+    }
+  },
+  {
+    "file": "tech-ceos.json",
+    "reason": "quote not found verbatim on source page",
+    "r": {
+      "speaker": "Sam Altman",
+      "speaker_role": "CEO of OpenAI",
+      "claim": "2026 will likely see AI systems that can figure out novel insights.",
+      "quote": "Altman claimed that next year, in 2026, the world will “likely see the arrival of [AI] systems that can figure out novel insights.”",
+      "source_url": "https://techcrunch.com/2025/06/11/sam-altman-thinks-ai-will-have-novel-insights-next-year",
+      "source_title": "Sam Altman thinks AI will have ‘novel insights’ next year | TechCrunch",
+      "made_at": "2025-06-11",
+      "deadline": "2026-12-31",
+      "topic": "ai",
+      "confidence": 70,
+      "confidence_basis": "inferred",
+      "conviction": 2,
+      "importance": 4,
+      "baseline": null,
+      "outcome": "open",
+      "outcome_evidence": [],
+      "notes": "From Altman's 'The Gentle Singularity' post (his blog reads: '2026 will likely see the arrival of systems that can figure out novel insights.'). TechCrunch itself calls the claim somewhat vague, so grading it will need a definition of 'novel insights'. The deadline is a week away at writing and the outcome is not yet graded."
+    }
+  },
+  {
+    "file": "tech-ceos.json",
+    "reason": "quote not found verbatim on source page",
+    "r": {
+      "speaker": "Jensen Huang",
+      "speaker_role": "Founder and CEO of Nvidia",
+      "claim": "Within five years AI will do well on every test a human can be given.",
+      "quote": "I'm guessing in five years time, we'll do well on every single one",
+      "source_url": "https://www.foxbusiness.com/technology/nvidia-ceo-jensen-huang-says-ai-could-pass-most-human-tests-5-years",
+      "source_title": "Nvidia CEO Jensen Huang says AI could pass most human tests in 5 years | Fox Business",
+      "made_at": "2024-03-03",
+      "deadline": "2029-03-03",
+      "topic": "ai",
+      "confidence": null,
+      "confidence_basis": "none",
+      "conviction": 2,
+      "importance": 4,
+      "baseline": null,
+      "outcome": "open",
+      "outcome_evidence": [],
+      "notes": "Said at the SIEPR Economic Summit at Stanford on 2024-03-01; he made it conditional on how AGI is defined. The full quote begins 'If I gave an AI… every single test that you can possibly imagine…'. Fox's headline says 'most' tests while the quote says 'every single one'."
+    }
+  }
+]

@@ -1,0 +1,478 @@
+[
+ {
+  "baseline": null,
+  "notes": "Quote is Fortune's description of Wilson's target, not a verbatim Wilson sentence. S&P 500 closed 2023 at 4,769.83, ~22% above target. Grading rule used: point targets count as hit only if the actual close landed within 5% of the target.",
+  "speaker": "Mike Wilson",
+  "speaker_role": "Morgan Stanley strategist",
+  "claim": "S&P 500 will end 2023 near 3,900 (almost unchanged), after a Q1 trough of 3,000-3,300",
+  "quote": "The top-rated strategist sees a “volatile path” to get to his 2023 year-end S&P 500 base-case target of 3,900 index points, about 2% below where the gauge closed on Friday.",
+  "source_url": "https://fortune.com/2022/11/14/wall-street-top-strategist-morgan-stanley-michael-wilson-stocks-on-volatile-path-to-nowhere-in-2023/",
+  "source_title": "Fortune: Wall Street's top strategist sees volatile path to nowhere in 2023",
+  "made_at": "2022-11-14",
+  "deadline": "2023-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 4,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://www.boston.com/news/business/2023/12/29/stocks-end-2023-up-20-for-the-year-as-resilient-economy-energizes-investors/",
+    "quote": "The S&P 500 slipped 13.52 points, or 0.3%, to 4,769.83.",
+    "published": "2023-12-29"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Directionally right (beat consensus) but the 23.3% price gain was well above the 12-15% range; graded miss on magnitude. Lee was among the most bullish strategists at the time. Grading rule used: point targets count as hit only if the actual close landed within 5% of the target.",
+  "speaker": "Tom Lee",
+  "speaker_role": "Fundstrat co-founder / head of research",
+  "claim": "S&P 500 returns 12-15% in 2024 (Fundstrat target 5,200), surprising consensus to the upside",
+  "quote": "We expect equities to surprise consensus to the upside in 2024, delivering 12% to 15% returns.",
+  "source_url": "https://ca.finance.yahoo.com/news/heres-complete-rundown-wall-streets-025732308.html",
+  "source_title": "Business Insider: Here's a complete rundown of Wall Street's 2024 stock market predictions",
+  "made_at": "2023-12-18",
+  "deadline": "2024-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://amp.newser.com/story/361804/stocks-drop-at-the-end-of-a-winning-year.html",
+    "quote": "The S&P 500 fell 25.31 points, or 0.4%, to 5,881.63, but still managed to rack up a gain of 23.3% for the year",
+    "published": "2024-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Target of 4,200 is stated on the same page (JPMorgan: bearish, S&P 500 price target of 4,200); outlook note was co-authored. S&P 500 closed 2024 at 5,881.63. Grading rule used: point targets count as hit only if the actual close landed within 5% of the target.",
+  "speaker": "Marko Kolanovic",
+  "speaker_role": "JPMorgan chief market strategist (2024 outlook with Dubravko Lakos-Bujas)",
+  "claim": "S&P 500 ends 2024 near 4,200, with downside for equities from late-2023 levels",
+  "quote": "We expect lackluster global earnings growth with downside for equities from current levels,",
+  "source_url": "https://ca.finance.yahoo.com/news/heres-complete-rundown-wall-streets-025732308.html",
+  "source_title": "Business Insider: Here's a complete rundown of Wall Street's 2024 stock market predictions",
+  "made_at": "2023-12-18",
+  "deadline": "2024-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 4,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://amp.newser.com/story/361804/stocks-drop-at-the-end-of-a-winning-year.html",
+    "quote": "The S&P 500 fell 25.31 points, or 0.4%, to 5,881.63, but still managed to rack up a gain of 23.3% for the year",
+    "published": "2024-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Page lists a 5,400 target. Actual 23.3% gain closed ~9% above target; he was bullish and too low. Grading rule used: point targets count as hit only if the actual close landed within 5% of the target.",
+  "speaker": "Ed Yardeni",
+  "speaker_role": "Yardeni Research president / chief investment strategist",
+  "claim": "S&P 500 rises 17% in 2024 to about 5,400",
+  "quote": "Market veteran Ed Yardeni expects the S&P 500 to surge 17% in 2024",
+  "source_url": "https://ca.finance.yahoo.com/news/heres-complete-rundown-wall-streets-025732308.html",
+  "source_title": "Business Insider: Here's a complete rundown of Wall Street's 2024 stock market predictions",
+  "made_at": "2023-12-18",
+  "deadline": "2024-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://amp.newser.com/story/361804/stocks-drop-at-the-end-of-a-winning-year.html",
+    "quote": "The S&P 500 fell 25.31 points, or 0.4%, to 5,881.63, but still managed to rack up a gain of 23.3% for the year",
+    "published": "2024-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Claim is a floor ('at least 13%'), so graded hit; the point target on the page was 5,200 (actual close 5,881.63). Grading rule used: point targets count as hit only if the actual close landed within 5% of the target.",
+  "speaker": "John Stoltzfus",
+  "speaker_role": "Oppenheimer chief investment strategist",
+  "claim": "S&P 500 records highs and gains at least 13% in 2024",
+  "quote": "Oppenheimer's chief investment strategist John Stoltzfus expects record highs and a gain of at least 13% in 2024.",
+  "source_url": "https://ca.finance.yahoo.com/news/heres-complete-rundown-wall-streets-025732308.html",
+  "source_title": "Business Insider: Here's a complete rundown of Wall Street's 2024 stock market predictions",
+  "made_at": "2023-12-18",
+  "deadline": "2024-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "hit",
+  "outcome_evidence": [
+   {
+    "url": "https://amp.newser.com/story/361804/stocks-drop-at-the-end-of-a-winning-year.html",
+    "quote": "The S&P 500 fell 25.31 points, or 0.4%, to 5,881.63, but still managed to rack up a gain of 23.3% for the year",
+    "published": "2024-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "S&P 500 closed 2024 at 5,881.63, ~26% above 4,650. Grading rule used: point targets count as hit only if the actual close landed within 5% of the target.",
+  "speaker": "Barry Bannister",
+  "speaker_role": "Stifel chief equity strategist",
+  "claim": "S&P 500 tops out around 4,650 in 2024 after a first-half rise",
+  "quote": "Market strategist Barry Bannister of Stifel expects the S&P 500 to rise in the first half of 2024 before topping out at around 4,650",
+  "source_url": "https://ca.finance.yahoo.com/news/heres-complete-rundown-wall-streets-025732308.html",
+  "source_title": "Business Insider: Here's a complete rundown of Wall Street's 2024 stock market predictions",
+  "made_at": "2023-12-18",
+  "deadline": "2024-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://amp.newser.com/story/361804/stocks-drop-at-the-end-of-a-winning-year.html",
+    "quote": "The S&P 500 fell 25.31 points, or 0.4%, to 5,881.63, but still managed to rack up a gain of 23.3% for the year",
+    "published": "2024-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Page also quotes: 'It’s not going to be a short and shallow recession; it’s going to be severe, long, and ugly.' US real GDP grew 2.5% in 2023. The first quote is Fortune's paraphrase. Also predicted S&P 500 could fall 30-40%; index rose 24% in 2023.",
+  "speaker": "Nouriel Roubini",
+  "speaker_role": "Economist, NYU Stern professor emeritus",
+  "claim": "US recession starting by end-2022 and lasting through 2023 ('severe, long, and ugly')",
+  "quote": "this week, Roubini said that a recession is likely to hit the U.S. by the end of 2022 before spreading globally next year, conceivably lasting for the entirety of 2023.",
+  "source_url": "https://fortune.com/2022/09/21/long-ugly-recession-dr-doom-nouriel-roubini/",
+  "source_title": "Fortune: Prepare for a 'long and ugly' recession, says Dr. Doom",
+  "made_at": "2022-09-21",
+  "deadline": "2023-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 5,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://www.bea.gov/news/2024/gross-domestic-product-fourth-quarter-and-year-2023-advance-estimate",
+    "quote": "increased 2.5 percent in 2023 (from the 2022 annual level to the 2023 annual level), compared with an increase of 1.9 percent in 2022",
+    "published": "2024-01-25"
+   },
+   {
+    "url": "https://fortune.com/2023/12/11/us-economy-pessimists-bet-2023-recession-failed-doubling-down-2024-outlook",
+    "quote": "the economy never came close to one as the labor market went from strength to strength.",
+    "published": "2023-12-11"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Quote copied from page (ends with trailing space/curly quotes as printed). Fortune: Rosenberg said S&P 500 'could drop as much as 30%'; the index gained ~24% in 2023.",
+  "speaker": "David Rosenberg",
+  "speaker_role": "Founder, Rosenberg Research; ex-Merrill Lynch chief economist",
+  "claim": "US recession is underway/starting in early 2023, with stocks possibly falling another 30%",
+  "quote": "“The recession’s just starting,”",
+  "source_url": "https://fortune.com/2023/02/07/economist-david-rosenberg-warns-recession-just-starting-stocks-could-drop-30-percent/",
+  "source_title": "Fortune: Economist warns the 'recession's just starting'",
+  "made_at": "2023-02-07",
+  "deadline": "2023-12-31",
+  "topic": "markets",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 5,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://www.bea.gov/news/2024/gross-domestic-product-fourth-quarter-and-year-2023-advance-estimate",
+    "quote": "increased 2.5 percent in 2023 (from the 2022 annual level to the 2023 annual level), compared with an increase of 1.9 percent in 2022",
+    "published": "2024-01-25"
+   },
+   {
+    "url": "https://fortune.com/2023/12/11/us-economy-pessimists-bet-2023-recession-failed-doubling-down-2024-outlook",
+    "quote": "the economy never came close to one as the labor market went from strength to strength.",
+    "published": "2023-12-11"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Fox Business page date read as 2023-01-25. Premise that a recession began in 2022 not supported: 2022 real GDP grew 1.9%, 2023 grew 2.5%.",
+  "speaker": "Peter Schiff",
+  "speaker_role": "CEO, Euro Pacific Capital",
+  "claim": "The US recession will continue and worsen in 2023",
+  "quote": "I think the recession that began in 2022 will continue and worsen in 2023.",
+  "source_url": "https://foxbusiness.com/markets/peter-schiff-inflation-higher-year-end-us-debt-top-economic-hurdles",
+  "source_title": "Fox Business: Peter Schiff: Inflation will be higher by year's end",
+  "made_at": "2023-01-25",
+  "deadline": "2023-12-31",
+  "topic": "markets",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 5,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://www.bea.gov/news/2024/gross-domestic-product-fourth-quarter-and-year-2023-advance-estimate",
+    "quote": "increased 2.5 percent in 2023 (from the 2022 annual level to the 2023 annual level), compared with an increase of 1.9 percent in 2022",
+    "published": "2024-01-25"
+   },
+   {
+    "url": "https://fortune.com/2023/12/11/us-economy-pessimists-bet-2023-recession-failed-doubling-down-2024-outlook",
+    "quote": "the economy never came close to one as the labor market went from strength to strength.",
+    "published": "2023-12-11"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "'Possibly' hedges the first half; the 2024 clause is stated flatly. CPI was 2.9% in Dec 2024 vs 9.1% peak in June 2022. CBS quote is a substring of the sentence on the page.",
+  "speaker": "Peter Schiff",
+  "speaker_role": "CEO, Euro Pacific Capital",
+  "claim": "US year-over-year inflation rises to retake its 2022 high by end of 2023, or else in 2024",
+  "quote": "I still think, by the end of the year, inflation will be headed higher again, with the year-over-year increase possibly taking out the high from 2022. If it doesn't take out the 2022 high in 2023, it will do so in 2024.",
+  "source_url": "https://foxbusiness.com/markets/peter-schiff-inflation-higher-year-end-us-debt-top-economic-hurdles",
+  "source_title": "Fox Business: Peter Schiff: Inflation will be higher by year's end",
+  "made_at": "2023-01-25",
+  "deadline": "2024-12-31",
+  "topic": "markets",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 4,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://www.cbsnews.com/news/cpi-report-today-inflation-december-2024-federal-reserve-interest-rates/",
+    "quote": "inflation after it hit a four-decade high of 9.1% in June 2022",
+    "published": "2025-01-15"
+   },
+   {
+    "url": "https://www.foxbusiness.com/economy/cpi-inflation-december-2024",
+    "quote": "ticking up to 2.9% on an annual basis. The 2.9% reading is the highest since July 2024.",
+    "published": "2025-01-15"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "'Could definitely' read as likely; deadline inferred from his 2024 outlook ('A 10% to 12% rise in stock prices is not out of the question for 2024'). Dow closed 2024 at 42,544.22. Dow was 37,440 when he spoke (per article).",
+  "speaker": "Jeremy Siegel",
+  "speaker_role": "Wharton finance professor",
+  "claim": "Dow Jones Industrial Average gets past 40,000 in 2024",
+  "quote": "“We could definitely get it past 40,000,” Siegel continued.",
+  "source_url": "https://fortune.com/2024/01/05/wharton-jeremy-siegel-dow-surpass-40000-fed/",
+  "source_title": "Fortune: Wharton's Jeremy Siegel says the Dow could surpass 40,000",
+  "made_at": "2024-01-05",
+  "deadline": "2024-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 2,
+  "outcome": "hit",
+  "outcome_evidence": [
+   {
+    "url": "https://amp.newser.com/story/361804/stocks-drop-at-the-end-of-a-winning-year.html",
+    "quote": "The Dow Jones Industrial Average fell 29.51 points, or 0.1%, to 42,544.22",
+    "published": "2024-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Quote is the Motley Fool's paraphrase of Lee's interview with Anthony Scaramucci. Bitcoin peaked above $126,000 and was ~$87,500 on Dec 31, 2025; it never reached $250,000.",
+  "speaker": "Tom Lee",
+  "speaker_role": "Fundstrat co-founder / head of research",
+  "claim": "Bitcoin reaches $250,000 before the end of 2025 (after a possible dip to $60,000)",
+  "quote": "After that, however, he predicts it will increase to $250,000 before the year ends.",
+  "source_url": "https://www.fool.com/investing/2024/12/15/bitcoin-forecast-2025-from-analyst-predicted-2024",
+  "source_title": "Motley Fool: A Shocking Bitcoin Forecast for 2025 From the Wall Street Analyst Who Predicted Its Rise to $100,000 in 2024",
+  "made_at": "2024-12-15",
+  "deadline": "2025-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://finance.yahoo.com/news/bitcoin-set-first-yearly-loss-200008007.html",
+    "quote": "bitcoin hitting an all-time peak above $126,000 in early October.",
+    "published": "2025-12-31"
+   },
+   {
+    "url": "https://finance.yahoo.com/news/bitcoin-set-first-yearly-loss-200008007.html",
+    "quote": "It was last trading at $87,474.2.",
+    "published": "2025-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Preliminary Reuters close 6,847.18 (official 6,845.50), about 2% below 7,000: within 5% tolerance. Fortune page URL date 12/29; page metadata 2024-12-30 UTC. Tied for among the highest 2025 targets. Grading rule used: point targets count as hit only if the actual close landed within 5% of the target.",
+  "speaker": "Binky Chadha",
+  "speaker_role": "Deutsche Bank chief US equity & global strategist",
+  "claim": "S&P 500 reaches 7,000 by end of 2025",
+  "quote": "His 2025 target of 7,000 points is among the most optimistic, reflecting his expectation for continued economic growth and low unemployment.",
+  "source_url": "https://fortune.com/2024/12/29/sp500-2024-rally-wall-street-forecasters-2025-stock-market-outlook",
+  "source_title": "Fortune/Bloomberg: S&P 500 2024 rally; Wall Street forecasters 2025 outlook",
+  "made_at": "2024-12-29",
+  "deadline": "2025-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "hit",
+  "outcome_evidence": [
+   {
+    "url": "https://www.thestandard.com.hk/market/article/320561/Wall-Street-ends-years-final-session-lower-but-ends-2025-with-big-annual-gains",
+    "quote": "the S&P 500 .SPX lost 50.37 points, or 0.73%, to end at 6,847.18 points",
+    "published": "2025-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "S&P 500 finished ~5% above 6,500 (just outside tolerance); direction right, magnitude low. Grading rule used: point targets count as hit only if the actual close landed within 5% of the target.",
+  "speaker": "Dubravko Lakos-Bujas",
+  "speaker_role": "Head of JPMorgan market research",
+  "claim": "S&P 500 rises to 6,500 by end of 2025",
+  "quote": "who expects the S&P 500 to rise to 6,500 next year, a gain of about 9% from Friday’s level.",
+  "source_url": "https://fortune.com/2024/12/29/sp500-2024-rally-wall-street-forecasters-2025-stock-market-outlook",
+  "source_title": "Fortune/Bloomberg: S&P 500 2024 rally; Wall Street forecasters 2025 outlook",
+  "made_at": "2024-12-29",
+  "deadline": "2025-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://www.thestandard.com.hk/market/article/320561/Wall-Street-ends-years-final-session-lower-but-ends-2025-with-big-annual-gains",
+    "quote": "the S&P 500 .SPX lost 50.37 points, or 0.73%, to end at 6,847.18 points",
+    "published": "2025-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "S&P 500 finished ~5.3% above 6,500, marginally outside the 5% tolerance; direction right. Wilson had been bearish for much of the prior rally. Grading rule used: point targets count as hit only if the actual close landed within 5% of the target.",
+  "speaker": "Mike Wilson",
+  "speaker_role": "Morgan Stanley CIO / chief US equity strategist",
+  "claim": "S&P 500 ends 2025 around 6,500",
+  "quote": "Morgan Stanley strategist Michael Wilson expects the S&P 500 to end 2025 around 6,500, up 11% from Friday’s close.",
+  "source_url": "https://www.thinkadvisor.com/amp/2024/11/18/prominent-wall-street-bear-sees-stocks-booming-in-2025/",
+  "source_title": "ThinkAdvisor: Prominent Wall Street bear sees stocks booming in 2025",
+  "made_at": "2024-11-18",
+  "deadline": "2025-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "miss",
+  "outcome_evidence": [
+   {
+    "url": "https://www.thestandard.com.hk/market/article/320561/Wall-Street-ends-years-final-session-lower-but-ends-2025-with-big-annual-gains",
+    "quote": "the S&P 500 .SPX lost 50.37 points, or 0.73%, to end at 6,847.18 points",
+    "published": "2025-12-31"
+   }
+  ]
+ },
+ {
+  "baseline": null,
+  "notes": "Fortune's paraphrase of ARK's target; depends on robotaxi revenue reaching 25% of Tesla revenue by 2027 (per page). Current Tesla price not checked.",
+  "speaker": "Cathie Wood",
+  "speaker_role": "ARK Invest CEO / CIO",
+  "claim": "Tesla stock reaches $2,000 per share by 2027",
+  "quote": "Wood argued that Tesla stock will surge over 1,100% to $2,000 per share by 2027 as its planned robotaxi fleet rolls out",
+  "source_url": "https://fortune.com/2023/04/21/cathie-wood-tesla-stock-price-2000-robotaxi-boom",
+  "source_title": "Fortune: Cathie Wood thinks a robotaxi boom will boost Tesla stock to $2,000 within 5 years",
+  "made_at": "2023-04-21",
+  "deadline": "2027-12-31",
+  "topic": "markets",
+  "confidence": 85,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "open",
+  "outcome_evidence": []
+ },
+ {
+  "baseline": null,
+  "notes": "Firm-level target attributed to Wilson's report. Not graded; year not over.",
+  "speaker": "Mike Wilson",
+  "speaker_role": "Morgan Stanley CIO / chief US equity strategist",
+  "claim": "S&P 500 finishes 2026 at 7,800",
+  "quote": "forecasting the index will finish 2026 at 7,800",
+  "source_url": "https://finance.yahoo.com/news/wall-streets-2026-forecasts-are-rolling-in--and-some-see-the-sp-500-hitting-8000-110002501.html",
+  "source_title": "Yahoo Finance: Wall Street's 2026 forecasts are rolling in — and some see the S&P 500 hitting 8,000",
+  "made_at": "2025-11-27",
+  "deadline": "2026-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "open",
+  "outcome_evidence": []
+ },
+ {
+  "baseline": null,
+  "notes": "Report authored by Deutsche Bank's equities strategy team led by Chadha. Outcome not yet gradeable.",
+  "speaker": "Binky Chadha",
+  "speaker_role": "Deutsche Bank chief US equity & global strategist",
+  "claim": "S&P 500 reaches 8,000 by year-end 2026",
+  "quote": "Deutsche Bank set a year-end 2026 price target of 8,000 for the benchmark index in a new outlook published on Tuesday",
+  "source_url": "https://finance.yahoo.com/news/wall-streets-2026-forecasts-are-rolling-in--and-some-see-the-sp-500-hitting-8000-110002501.html",
+  "source_title": "Yahoo Finance: Wall Street's 2026 forecasts are rolling in — and some see the S&P 500 hitting 8,000",
+  "made_at": "2025-11-27",
+  "deadline": "2026-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "open",
+  "outcome_evidence": []
+ },
+ {
+  "baseline": null,
+  "notes": "Target later revised per other reports (not read here). Original call graded on original number.",
+  "speaker": "Ed Yardeni",
+  "speaker_role": "Yardeni Research president / chief investment strategist",
+  "claim": "S&P 500 reaches 7,700 by end of 2026",
+  "quote": "he expects the S&P 500 to reach 7,700 by the end of next year.",
+  "source_url": "https://finance.yahoo.com/news/ed-yardeni-sees-sp-500-reaching-7700-next-year-says-profits-and-growth-will-remain-resilient-191946146.html",
+  "source_title": "Yahoo Finance: Ed Yardeni sees S&P 500 reaching 7,700 next year",
+  "made_at": "2025-12-08",
+  "deadline": "2026-12-31",
+  "topic": "markets",
+  "confidence": 70,
+  "confidence_basis": "inferred",
+  "conviction": 2,
+  "importance": 3,
+  "outcome": "open",
+  "outcome_evidence": []
+ }
+]
