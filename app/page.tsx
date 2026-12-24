@@ -8,7 +8,7 @@ export default function Home() {
   const rows = speakers.map((s) => {
     const preds = predictions.filter((p) => p.speaker === s.handle);
     return { s, preds, st: statsFor(preds) };
-  }).sort((a, b) => b.st.gravity - a.st.gravity);
+  }).sort((a, b) => Number(b.st.resolved >= 3) - Number(a.st.resolved >= 3) || b.st.gravity - a.st.gravity);
 
   return (
     <div className="space-y-6">
@@ -17,7 +17,7 @@ export default function Home() {
       ) : (
         <div className="rounded-xl bg-white px-4 py-2 text-sm ring-1 ring-ink/10">
           <b>Early proof of concept.</b> {predictions.length} sourced predictions from {speakers.length} people. A small, uneven sample
-          (heavy on AI, markets and Musk), not a ranking of who is best. Every quote was re-checked against its source page. Open a profile to see the evidence and caveats.
+          (heavy on AI, markets and Musk), not a ranking of who is best. Every quote was re-checked against its source page. People with fewer than 3 resolved predictions are listed last. Open a profile for evidence and caveats.
         </div>
       )}
       <section>
